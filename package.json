@@ -1,0 +1,13 @@
+{
+  "name": "page-master",
+  "version": "1.0.0",
+  "description": "Tu proyecto",
+  "main": "index.html",
+  "scripts": {
+    "start": "web-dev-server --node-resolve --open --watch",
+    "dev": "wds --node-resolve --open"
+  },
+  "devDependencies": {
+    "@web/dev-server": "^0.4.6"
+  }
+}

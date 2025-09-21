@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Exercise9</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" media="screen" href="CSS/estilo.css" />
+    
+</head>
+<body>
+    <div class="principal">
+    <form method="get" name="registro" onsubmit="validarFormulario(event)" action="index9.html">
+       
+        <label>Nombre:</label>
+        <input class="cajas" type="text" name="nombre" id="nombre" onblur="validarNombre()"/>
+         <span id="errorNombre"></span>
+        <br>
+        <label>Email:</label>
+        <input class="cajas" type="email" name="email" id="email" onblur="validarEmail()"/>
+         <span id="errorEmail"></span>
+        <br>
+        <label>Password:</label>
+        <input class="cajas" type="password" name="password" id="password" onblur="validarPassword()"/>
+        <span id="errorPassword"></span>
+        <br>
+        <label>Comentarios:</label>
+        <textarea id="comentarios" name="comentarios" onblur="validarComentarios()"></textarea>
+        <span id="errorComentariosta"></span>
+        <br>
+        <input class="boton" type="submit" id="enviar" value="Enviar">
+        <input class="boton" type="reset" id="reset" value="Reset">
+
+    </form>
+    </div>
+    <script src="ejer9.js" defer></script>
+</body>
+</html>
